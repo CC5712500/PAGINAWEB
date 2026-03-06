@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web:
+    build: .               # Construye usando el Dockerfile que creamos
+    ports:
+      - "8000:80"          # Tu PC puerto 8000 → contenedor puerto 80
+    volumes:
+      - .:/var/www/html    # Cambios en archivos se ven al instante
